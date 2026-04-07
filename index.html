@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Turtle WoW Buff Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wow-container">
+    <div class="header">
+        <img src="https://turtlecraft.gg/build/assets/turtlewow_logo_lettering-CxbXgOXB.png" alt="Turtle WoW Logo" class="logo">
+        <h1>Blasted lands consumables calculator</h1>
+    </div>
+
+    <div class="content-box">
+        <div class="input-group">
+            <label for="quest-select">Select Buff (Quest):</label>
+            <select id="quest-select" onchange="calculateReagents()">
+                <option value="none">-- Choose a Buff --</option>
+                <option value="spirit">Gizzard Gum (Vulture's Vigor) +25 SPIRIT</option>
+                <option value="intellect">Cerebral Cortex Compound (Infallible Mind) +25 INTELLECT</option>
+                <option value="agility">Ground Scorpok Assay (The Decisive Striker) +25 AGILITY</option>
+                <option value="stamina">Lung Juice Cocktail (A Boar's Vitality) +25 STAMINA</option>
+                <option value="strength">R.O.I.D.S. (Snickerfang Jowls) +25 STRENGTH</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" value="1" min="1" oninput="calculateReagents()">
+        </div>
+
+        <hr class="divider">
+
+        <div id="results-area">
+            <h3>Required Reagents:</h3>
+            <ul id="reagent-list">
+                <li class="placeholder">Select a consumable to see requirements.</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
